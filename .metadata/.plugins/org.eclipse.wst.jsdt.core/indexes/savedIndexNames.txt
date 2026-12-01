@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\Hackett Horst\Desktop\Nueva carpeta\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3212888057.index
+2314169245.index
+3277975820.index
+3816933627.index
+1581822320.index
+493435557.index
+2375377687.index
